@@ -68,3 +68,5 @@ By the way, this is my first operating system I ever made. I needed a lot of exp
 Keep the Makefile, bendo.bash, boot.s, grub.cfg, and the linker.ld with the Astraos.cpp, the .gitignore, and the readme.md.
 
  You need WSL (Windows Subsystem Linux) or you will need to be on a Linux operating system. Don't expect this to work on Windows. Unless you somehow boot into multiboot 1 and make the .iso file for my operating system on Windows. This uses the i686-elf-g++ compiler which is only installed on Linux. 
+
+This was made as an example that you can use for kernels, and other things that you will need for your own operating system. I did provide enough to make an actual Operating System though.
